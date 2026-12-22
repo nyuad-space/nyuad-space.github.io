@@ -11,7 +11,7 @@
 
 
 <meta property="og:type" content="website"/>
-<meta property="og:url" content="http://localhost:4000/projects/srm/"/>
+<meta property="og:url" content="https://nyuad.space/projects/srm/"/>
 
   <meta property="og:title" content="Staged Release Mechanism (SRM) 2025"/>
 
@@ -417,8 +417,8 @@
           <div class="team-list ms-1">
             
               
-              <a href="/team/will" class="small">
-                Will Andre Pasimio Llaneta
+              <a href="/team/andre" class="small">
+                Andre Llaneta
               </a>
               ,
             
@@ -454,7 +454,7 @@
 
       <!-- RIGHT COLUMN: Blurb -->
       <div class="col-12 col-md-6 mb-4">
-        <div class="content">The Staged Release Mechanism (SRM) is a mechanically and electrically redundant hold-down and release mechanism (HDRM) developed for staged high powered sounding rockets. The SRM is a redundant, reusable, and resettable replacement for both pyrotechnic fasteners and non-pyrotechnic separation mechanisms. This new mechanism is desgined to fit in the annular space between the outer and inner tubes to accomodate the use of a booster motor in the upper stage. This design consolidates many parts to save space and allows for faster and easier tensioning. It was developed in succession to the 2023 HDRM that was used in Haloship.</div>
+        <div class="content">The Staged Release Mechanism (SRM) is a mechanically and electrically redundant hold-down and release mechanism (HDRM) developed for staged high-powered sounding rockets. The SRM is a redundant, reusable, and resettable replacement for both pyrotechnic fasteners and non-pyrotechnic separation mechanisms. This new mechanism is designed to fit in the annular space between the outer and inner tubes to accommodate the use of a booster motor in the upper stage. This design consolidates many parts to save space and allows for faster and easier tensioning. It was developed in succession to the 2023 HDRM that was used in Haloship.</div>
       </div>
 
     </div> <!-- /.row -->
@@ -510,21 +510,21 @@
 <p><img src="/assets/images/projects/srm/HDRMTest.gif" alt="HDRM Test" /></p>
 
 <h3 id="srm-assembly">SRM Assembly</h3>
-<p><img src="/assets/images/projects/stagefright/srm.png" alt="HDRM Assembly" /></p>
+<p><img src="/assets/images/projects/stagefright/srm.png" alt="SRM Assembly" /></p>
 <model-viewer src="/assets/models/srm.glb" alt="My Stage Fright Rocket" camera-controls="" auto-rotate="" tone-mapping="neutral" exposure="0.6" environment-image="neutral" shadow-intensity="0.2" style="width:100%;max-width:600px;height:400px;">
 </model-viewer>
 
 <h3 id="about-the-project">About The Project</h3>
 
-<p>The 2025 Staged Release Mechanism (SRM) builds on 2023’s over-center latch architecture with several key advancements in redundancy, materials, sensing and electronics integration. It now employs two separate dual over-center latch arrangements on opposite sides to accomodate a booster motor, each driven by a high-torque cored metal-brush DC actuator with precision gearing. the latch systems are linekd by steel wire such that only one of the linear actuators are needed to release the deployables and thus separate the stages. Spring-loaded separators are now integrated directly within the SRM housing, delivering the kinetic energy needed for both parachute deployment and booster ignition under all recovery configurations. Both latch systems use ToF (Time-of-Flight) position sensors (±1 mm accuracy) to continuously verify latch position, feeding real-time data over dedicated, redundant I2C-bus channels to the central flight computer.</p>
+<p>The 2025 Staged Release Mechanism (SRM) builds on 2023’s over-center latch architecture with several key advancements in redundancy, materials, sensing and electronics integration. It now employs two separate dual over-center latch arrangements on opposite sides to accommodate a booster motor, each driven by a high-torque cored metal-brush DC actuator with precision gearing. The latch systems are linked by steel wire such that only one of the linear actuators is needed to release the deployables and thus separate the stages. Spring-loaded separators are now integrated directly within the SRM housing, delivering the separation force needed for both parachute deployment and future staged configurations. Both latch systems use ToF (Time-of-Flight) position sensors (±1 mm accuracy) to continuously verify latch position, feeding real-time data over dedicated, redundant I2C-bus channels to the central flight computer.</p>
 
 <p>Constructed from selective laser melted (SLM) AlSi10Mg and SUS316L stainless steel, the 2025 SRM maintains the same overall weight as its 2023 predecessor, despite an increase in physical volume due to its more complex, multi-stage geometry. This optimization balances structural integrity with thermal and mechanical tolerances across all flight phases.</p>
 
-<p>A set of custom-designed printed circuit boards (PCBs) forms the electrical backbone of the system, enabling seamless integration with breakaway USB-C connectors. These boards handle critical functions such as USB-C breakout, real-time sensor data aggregation, PWM control of the linear actuators, and regulated power distribution. The system is designed for top-down power and signal delivery with all electronics reside in the upper stage’s avionics bay, allowing the lower stage to remain completely passive. This architecture not only simplifies staging logic and reduces failure points, but also eliminates the need for redundant electronics in the booster stage. The HDRM continues to be fully resettable and consumable-free, with a manual reset process that takes less than two minutes, supporting fast and repeated ground testing of flight-critical separation events.</p>
+<p>A set of custom-designed printed circuit boards (PCBs) forms the electrical backbone of the system, enabling seamless integration with breakaway USB-C connectors. These boards handle critical functions such as USB-C breakout, real-time sensor data aggregation, PWM control of the linear actuators, and regulated power distribution. The system is designed for top-down power and signal delivery with all electronics housed in the upper stage’s avionics bay, allowing the lower stage to remain completely passive. This architecture not only simplifies staging logic and reduces failure points, but also eliminates the need for redundant electronics in the booster stage. The SRM continues to be fully resettable and consumable-free, with a manual reset process that takes less than two minutes, supporting fast and repeated ground testing of flight-critical separation events.</p>
 
-<p>Development was driven by a multidisciplinary team of four NYU Abu Dhabi electrical engineering students. Instead of fabricating multiple hardware prototypes, the team employed co-simulation across MATLAB/Simulink, Simscale and Onshape to solve structural, thermal and kinematic challenges in the virtual domain. Only once performance objectives were met in simulation did they engage global vendors to machine and 3D-print flight-ready components.</p>
+<p>Development was driven by a multidisciplinary team of four NYU Abu Dhabi electrical engineering students. Instead of fabricating multiple hardware prototypes, the team relied on a detailed CAD assembly in Onshape alongside preliminary structural simulations in SimScale to evaluate fit, kinematics, and loads before engaging global vendors to machine and 3D-print flight-ready components. Only once performance objectives were met in simulation did they engage global vendors to machine and 3D-print flight-ready components.</p>
 
-<p>Flight qualification took place at the IREC 2025 launch in June, when the SRM successfully separated both stages of “Stage Fright” at 7770 ft, deploying the drogue parachute with zero anomalies. This iteration’s extreme reusability, multimode actuation and comprehensive health monitoring was designed with aerospace industry standards in mind.</p>
+<p>Flight qualification took place at the IREC 2025 launch in June, when the SRM successfully separated both stages of “Stage Fright” at 7,770 ft, deploying the drogue parachute with zero anomalies. This iteration’s reusability, redundant actuation, and onboard sensing were designed with aerospace engineering practices in mind.</p>
 
 </div>
         
@@ -560,7 +560,7 @@
             </div>
           
             <div class="gallery-item">
-              <div class="gallery-image"><img src="/assets/images/projects/srm/succesfulrecovery.png"/></div>
+              <div class="gallery-image"><img src="/assets/images/projects/srm/succesfulrecovery.jpeg"/></div>
               
                 <div class="gallery-caption">Succesful recovery with the Male Coupler and breakway USB-C cables visible on the bottom of the upper stage.</div>
               
